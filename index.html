@@ -160,6 +160,21 @@
   .wa:hover{background:#0e7a3f}
   .wa svg{width:18px;height:18px;flex:none}
 
+  /* Estimativa por pessoa */
+  .estimate{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow);padding:6px 14px 14px}
+  .estimate .erow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    padding:8px 0;border-top:1px dashed var(--line);font-size:14.5px}
+  .estimate .erow:first-child{border-top:none}
+  .estimate .erow .v{font-weight:800;white-space:nowrap}
+  .estimate .erow .sub{color:var(--muted);font-size:12.5px;font-weight:600}
+  .estimate .totals{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .estimate .total{background:var(--gold-bg);border:1.5px solid var(--gold);border-radius:12px;
+    padding:10px 12px;text-align:center}
+  .estimate .total b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px;line-height:1.15;color:var(--gold)}
+  .estimate .total span{font-size:12.5px;font-weight:700;color:var(--muted)}
+  @media (min-width:760px){ .estimate{padding:8px 18px 18px} .estimate .total b{font-size:22px} }
+
   /* Pendências visíveis */
   .pend{margin-top:12px;display:grid;gap:8px}
   @media (min-width:760px){ .pend{grid-template-columns:1fr 1fr} }
@@ -230,6 +245,22 @@
       <li><b>Praia Municipal em 31/12</b> — confirmar o horário: (37) 3262-5300.</li>
       <li class="done"><b>Ingressos do Réveillon Absoluto</b> — comprados.</li>
     </ul>
+  </section>
+
+  <section aria-label="Estimativa por pessoa">
+    <h2>Estimativa por pessoa</h2>
+    <div class="estimate">
+      <div class="erow"><span>Casa do Glória <span class="sub">R$ 920 ÷ 5</span></span><span class="v">R$ 184</span></div>
+      <div class="erow"><span>Carro alugado <span class="sub">R$ 700 ÷ 5</span></span><span class="v">R$ 140</span></div>
+      <div class="erow"><span>Paraíso Perdido</span><span class="v">R$ 50–55</span></div>
+      <div class="erow"><span>Lancha Eco Tour</span><span class="v">a partir de R$ 100</span></div>
+      <div class="erow"><span>Trilha do Sol <span class="sub">ou</span> Mirante dos Cânions</span><span class="v">R$ 60 ou R$ 129–139</span></div>
+      <div class="totals">
+        <div class="total"><b>~R$ 535–545</b><span>por pessoa, com Trilha do Sol</span></div>
+        <div class="total"><b>~R$ 605–615</b><span>por pessoa, com Mirante</span></div>
+      </div>
+      <p class="note">Estimativa a confirmar, dividida por 5 pessoas. Sem ingressos do Réveillon (já comprados), comida e combustível.</p>
+    </div>
   </section>
 
   <section aria-label="Dia a dia resumido">
